@@ -1,0 +1,82 @@
+body{
+    background-color: rgb(61, 61, 61);
+}
+
+p{
+    position: fixed;
+    bottom: 0;
+    font-size: 25px;
+    background-color: purple;
+    color: white;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.title h1, h3{
+    position: absolute;
+    color: white;
+}
+.title h1{
+    top: 8%;
+    left: 0;
+    right: 0;
+    font-size: 60px;
+}
+.title h3{
+    top: 25%;
+    left: 0;
+    right: 0;
+    font-size: 30px;
+}
+
+.button{
+    position: absolute;
+    top: 50%;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.button button{
+    color: white;
+    font-size: 35px;
+}
+.button button:nth-child(1){
+    background-color: purple;
+}
+.button button:nth-child(2){
+    background-color: blue;
+}
+
+.yes{
+    display: none;
+    text-align: center;
+    text-transform: capitalize;
+}
+.yes span{
+ font-size: larger;
+ color: rgb(0, 0, 0);
+}
+
+.no{
+    display: none;
+    text-transform: capitalize;
+}
+
+.hidden {
+  display: none;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 25%;
+  left: 0;
+  right: 0;
+}
